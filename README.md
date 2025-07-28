@@ -1,4 +1,4 @@
-# Customer Outreach Campaign Notebook
+# MultIagent Customer Outreach Campaign 
 
 This Jupyter Notebook provides a comprehensive guide to creating a customer outreach campaign using the CrewAI platform. The notebook covers the following key elements:
 
